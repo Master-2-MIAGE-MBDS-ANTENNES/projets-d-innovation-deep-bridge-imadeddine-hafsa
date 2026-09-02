@@ -4,9 +4,19 @@ Ce guide concerne la consultation locale de résultats existants. Il n’install
 
 ## Avant de commencer
 
-Prévoir Python 3.12, Node.js 22.13 ou ultérieur avec npm, Git et un navigateur récent avec WebGL 2. Réserver environ 8 Go pour les dépendances, en plus des données et du cache d’imagerie. Un GPU NVIDIA n’est pas nécessaire pour la consultation.
+Prévoir Python 3.12, Node.js 22.13 ou ultérieur avec npm, Git avec Git LFS et un navigateur récent avec WebGL 2. Réserver environ 8 Go pour les dépendances, en plus des données et du cache d’imagerie. Un GPU NVIDIA n’est pas nécessaire pour la consultation.
 
-Cloner le dépôt depuis son adresse, puis ouvrir un terminal à sa racine : le dossier doit contenir `pyproject.toml` et `frontend/`. Utiliser un emplacement local qui ne soit pas synchronisé automatiquement vers un cloud.
+Installer Git LFS (`brew install git-lfs` sur macOS ; sur Windows, l’option Git LFS de Git for Windows), puis cloner le dépôt avec un compte ayant accès :
+
+```bash
+git clone https://github.com/Master-2-MIAGE-MBDS-ANTENNES/projets-d-innovation-deep-bridge-imadeddine-hafsa.git
+cd projets-d-innovation-deep-bridge-imadeddine-hafsa
+git lfs install --local
+git lfs pull
+git lfs fsck
+```
+
+Le dossier doit contenir `pyproject.toml`, `frontend/` et les trois scanners dans `nifti_sample/`. Utiliser un emplacement local qui ne soit pas synchronisé automatiquement vers un cloud. Préférer `git clone` au téléchargement « Code → Download ZIP », qui ne garantit pas la récupération des objets LFS.
 
 ## 1. Installer les dépendances
 
@@ -32,11 +42,11 @@ cd ..
 
 L’appel direct au Python de l’environnement évite de modifier la politique d’exécution PowerShell. Ne pas copier le dossier `.venv` ou `node_modules` d’une autre machine : ils doivent être installés sur la machine cible.
 
-## 2. Installer les données
+## 2. Vérifier les données récupérées
 
 Les examens et résultats déjà calculés peuvent être consultés sans relancer les modèles.
 
-Le propriétaire fournit séparément les fichiers privés correspondant à l’installation, par un canal autorisé. Les copier à la racine du clone en conservant exactement leurs noms et chemins relatifs, sans écraser une installation qui contient déjà d’autres résultats.
+Les fichiers ci-dessous sont déjà inclus dans le dépôt privé. `git lfs pull` récupère les objets volumineux sans relancer les modèles. Conserver leurs noms et leurs chemins relatifs.
 
 | Emplacement | Contenu utilisé |
 | --- | --- |
@@ -50,13 +60,13 @@ Le propriétaire fournit séparément les fichiers privés correspondant à l’
 | `artifacts_private/derived_plaque/` | résultats de plaque déjà dérivés |
 | `deepbridge_cuda_private_artifacts_<case_uid>/` | dossier extrait des masques TotalSegmentator et de leur provenance |
 
-Conserver l’ensemble des fichiers internes de ces répertoires : ne pas sélectionner seulement les masques et oublier les reçus, profils ou manifestes. Le cache `artifacts_private/viewer/` peut également être conservé pour limiter le chargement initial ; sinon l’application le reconstruit pour l’affichage, sans nouvelle inférence.
+Conserver l’ensemble des fichiers internes de ces répertoires : ne pas sélectionner seulement les masques et oublier les reçus, profils ou manifestes. Le cache `artifacts_private/viewer/` n’est pas versionné : l’application le reconstruit pour l’affichage, sans nouvelle inférence.
 
-Les ZIP originaux de résultats Colab doivent rester conservés par le propriétaire. Les placer aussi à la racine pour utiliser les fonctions d’import. Les dossiers DICOM/CAB, `excel/` et les anciens rapports exploratoires ne sont pas nécessaires à la simple consultation des résultats déjà importés. Ils restent utiles au propriétaire pour la traçabilité ou une préparation ultérieure : ce guide ne demande pas de les supprimer.
+Les ZIP originaux de résultats Colab disponibles et les trois ZIP runners sont présents à la racine. Les résultats déjà importés ne demandent pas un nouvel import. Les dossiers DICOM/CAB, `excel/` et les anciens rapports exploratoires ne sont pas nécessaires à la consultation des résultats déjà importés et restent sur l’installation d’origine.
 
 **Ne pas exécuter `deepbridge prepare` pour consulter les résultats existants** : cette commande reconstruit des manifestes à partir des sources. Ne pas remplacer le gabarit de lot Colab pour une simple consultation.
 
-Un clone sans données reste utilisable pour examiner le code et lancer les tests publics. Il affiche « Aucun examen installé » tant que les données n’ont pas été ajoutées.
+Après récupération complète, les trois cas doivent apparaître. Si un fichier NIfTI ne contient que quelques lignes commençant par `version https://git-lfs.github.com/spec/v1`, il s’agit d’un pointeur LFS : reprendre `git lfs pull` avant de lancer l’application.
 
 ## 3. Lancer l’application
 

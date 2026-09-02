@@ -1,0 +1,278 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "conservative": false,
+      "failed_stage": "sections",
+      "status": "VMTK_NATIVE_CRASH",
+      "surface": "surface_raw.vtp"
+    },
+    {
+      "attempt": 2,
+      "conservative": false,
+      "failed_stage": "sections",
+      "status": "VMTK_NATIVE_CRASH",
+      "surface": "surface_cleaned.vtp"
+    },
+    {
+      "attempt": 3,
+      "conservative": true,
+      "failed_stage": "sections",
+      "status": "VMTK_NATIVE_CRASH",
+      "surface": "surface_cleaned.vtp"
+    }
+  ],
+  "centerline_status": "NOT_VALIDATED",
+  "component_selection": {
+    "artificial_bridge_applied": false,
+    "discarded_disconnected_voxels": 494,
+    "input_component_count": 10,
+    "input_voxel_count": 22510,
+    "original_mask_modified": false,
+    "selected_component_label": 1,
+    "selected_fraction": 0.978054,
+    "selected_voxel_count": 22016,
+    "selection_method": "UNIQUE_26_CONNECTED_COMPONENT_INTERSECTING_CCA_AND_ICA_PRIORS"
+  },
+  "cross_sections_status": "NOT_VALIDATED",
+  "ecst": {
+    "conversion_from_nascet_used": false,
+    "reason": "CarotidAnalyzer plaque labels do not establish a closed outer-wall or the original vessel diameter at the lesion",
+    "required_evidence": "validated_outer_wall_or_original_diameter_geometry",
+    "status": "NOT_COMPUTABLE_WITH_CURRENT_EVIDENCE"
+  },
+  "evidence_quality": "INSUFFICIENT",
+  "geometry_gate": "GO_VMTK_RIGHT",
+  "geometry_status": "VMTK_NATIVE_CRASH",
+  "input_mask_sha256": {
+    "cca_prior": "fbc7e08b4ab38fcb96c06061dcfea09359e9d2f44894f9ec194287a7a65c99d6",
+    "ica_prior": "e1ffd6c05007965dbc9c5c4c97ef62acb83290f9feed78a798bdd42789519df6",
+    "lumen": "d48ea01292331acff6ce9ca05aaaef07155a92ae60f99ba6b3ae661bcaf391bb",
+    "plaque": "2236cd95f024e8ff5c5bbb11906193cf3504f1cc830a1bd00fb5233ce73fe2ea"
+  },
+  "limitations": [
+    "Geometry execution failed for this side only",
+    "No NASCET, Dmin, Dreference, stenosis percentage, or ECST value was emitted"
+  ],
+  "mesh_qc": {
+    "cleaned": {
+      "artificial_bridge_applied": false,
+      "boundary_edges": 0,
+      "bounds_ras_mm": [
+        11.064731,
+        31.736628,
+        -24.096239,
+        14.294426,
+        -121.8125,
+        -41.8125
+      ],
+      "connected_regions": 1,
+      "degenerate_cells_present": 0,
+      "degenerate_cells_removed": 0,
+      "maximum_triangle_area_mm2": 0.186726941043,
+      "measurement_surface_smoothed": false,
+      "minimum_triangle_area_mm2": 0.062241946345,
+      "non_manifold_edges": 0,
+      "open_profile_status": "CLOSED_FROM_BINARY_MASK",
+      "pass": true,
+      "points": 13122,
+      "scale_changed": false,
+      "self_intersection_check": "NOT_AVAILABLE_AS_ROBUST_NATIVE_VMTK_1_5_FILTER",
+      "triangles": 26248
+    },
+    "raw": {
+      "artificial_bridge_applied": false,
+      "boundary_edges": 0,
+      "bounds_ras_mm": [
+        11.064731,
+        31.736628,
+        -24.096239,
+        14.294426,
+        -121.8125,
+        -41.8125
+      ],
+      "connected_regions": 1,
+      "degenerate_cells_present": 0,
+      "degenerate_cells_removed": 0,
+      "maximum_triangle_area_mm2": 0.186726941043,
+      "measurement_surface_smoothed": false,
+      "minimum_triangle_area_mm2": 0.062241946345,
+      "non_manifold_edges": 0,
+      "open_profile_status": "CLOSED_FROM_BINARY_MASK",
+      "pass": true,
+      "points": 13122,
+      "scale_changed": false,
+      "self_intersection_check": "NOT_AVAILABLE_AS_ROBUST_NATIVE_VMTK_1_5_FILTER",
+      "triangles": 26248
+    },
+    "side": "right"
+  },
+  "nascet_candidate": {
+    "limitations": [
+      "RESEARCH_ONLY",
+      "NOT_CLINICALLY_VALIDATED"
+    ],
+    "measurements_emitted": false,
+    "reason": "CENTERLINE_OR_SECTIONS_NOT_VALIDATED",
+    "status": "NOT_COMPUTABLE"
+  },
+  "private_artifact_checksums": {
+    "centerline_attempt_1.vtp": "44dfa7060c2d8ae40fe29c28ece8b1bf8c2c560b8ef80df5830a460305843887",
+    "centerline_attempt_2.vtp": "44dfa7060c2d8ae40fe29c28ece8b1bf8c2c560b8ef80df5830a460305843887",
+    "centerline_attempt_3.vtp": "b761c63e5af88825c7795a20b4540f98d7ea925a3adf521006e8463f404ea270",
+    "logs/centerline_attempt_1.stderr.txt": "77347e704d4ad67a63ef968bc35ebad2754398bb23c678ee6af7ce497773ce3b",
+    "logs/centerline_attempt_1.stdout.txt": "3e847d3c2263619c477124726fd463569cb08b49670347aff1dd6a45bbf30f76",
+    "logs/centerline_attempt_2.stderr.txt": "b1de2ccc02e97dc4ae28c1490130f73e749af9b841d52243645ea29594364026",
+    "logs/centerline_attempt_2.stdout.txt": "3e847d3c2263619c477124726fd463569cb08b49670347aff1dd6a45bbf30f76",
+    "logs/centerline_attempt_3.stderr.txt": "ec2d18ba6f54c18f7de154e507c9aee00e151c765cc21e2044d2e93c99a38de6",
+    "logs/centerline_attempt_3.stdout.txt": "3e847d3c2263619c477124726fd463569cb08b49670347aff1dd6a45bbf30f76",
+    "logs/clean_attempt_2.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/clean_attempt_2.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/sections_attempt_1.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/sections_attempt_1.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/sections_attempt_2.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/sections_attempt_2.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/sections_attempt_3.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/sections_attempt_3.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/surface_attempt_1.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/surface_attempt_1.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lumen.nii.gz": "4ba8d74df1f21db1d95b4be9c94fbab18fcfdb403e1edc6a85a873c6fae7185b",
+    "mesh_qc.json": "324c5981947816f5837d670e6d98456bcd9980013784c86068e17db62d30af97",
+    "mesh_qc_cleaned.json": "21ad017ca276aea62f197896591c3ad880aa45ef7f99990ee4c0e3875412fb6e",
+    "mesh_qc_raw.json": "21ad017ca276aea62f197896591c3ad880aa45ef7f99990ee4c0e3875412fb6e",
+    "plaque.nii.gz": "2236cd95f024e8ff5c5bbb11906193cf3504f1cc830a1bd00fb5233ce73fe2ea",
+    "stage_logs.json": "7bf6f866530dd3b21b3ce3e821ca5e37a11c110ee9b7f20d38f9d12a36e1debe",
+    "surface_cleaned.vtp": "1d99321e277d667e560ce0fd109f4c74080e6cbd8badfc37090a9d8a0d634356",
+    "surface_raw.vtp": "5585829bf351d663ef6f407a2a96eccba4e167e66c3d02634e440a1ee7ec86e5"
+  },
+  "qc": [
+    "VMTK_NATIVE_CRASH"
+  ],
+  "second_model_warnings": [
+    "lumen_fragmented_outside_connecting_component"
+  ],
+  "seed_evidence": {
+    "manual_clicks": false,
+    "method": "FARTHEST_PHYSICAL_PAIR_WITHIN_COMPONENT_PRIOR_OVERLAPS",
+    "source_evidence": "selected_component_intersection_with_verified_proximal_CCA_prior",
+    "source_world_ras_mm": [
+      12.295201,
+      -23.850144,
+      -121.5
+    ],
+    "straight_line_separation_mm": 86.031462,
+    "target_evidence": "selected_component_intersection_with_verified_distal_ICA_prior",
+    "target_world_ras_mm": [
+      30.013969,
+      4.204572,
+      -42.125
+    ],
+    "uses_voxel_z_sorting": false
+  },
+  "segmentation_status": "CAROTID_SPECIFIC_WARN",
+  "side": "right",
+  "stage_summary": [
+    {
+      "attempt": 0,
+      "detail": "unique_26_connected_component_intersecting_CCA_and_ICA_priors",
+      "elapsed_seconds": 0.0,
+      "return_code": 0,
+      "side": "right",
+      "signal": null,
+      "stage": "extract_component",
+      "status": "PASS"
+    },
+    {
+      "attempt": 1,
+      "elapsed_seconds": 4.925735,
+      "return_code": 0,
+      "side": "right",
+      "signal": null,
+      "stage": "surface",
+      "status": "PASS",
+      "stderr_file": "logs/surface_attempt_1.stderr.txt",
+      "stdout_file": "logs/surface_attempt_1.stdout.txt"
+    },
+    {
+      "attempt": 2,
+      "elapsed_seconds": 3.390515,
+      "return_code": 0,
+      "side": "right",
+      "signal": null,
+      "stage": "clean",
+      "status": "PASS",
+      "stderr_file": "logs/clean_attempt_2.stderr.txt",
+      "stdout_file": "logs/clean_attempt_2.stdout.txt"
+    },
+    {
+      "attempt": 1,
+      "elapsed_seconds": 3.62151,
+      "return_code": 0,
+      "side": "right",
+      "signal": null,
+      "stage": "centerline",
+      "status": "PASS",
+      "stderr_file": "logs/centerline_attempt_1.stderr.txt",
+      "stdout_file": "logs/centerline_attempt_1.stdout.txt"
+    },
+    {
+      "attempt": 1,
+      "elapsed_seconds": 16.667432,
+      "return_code": -11,
+      "side": "right",
+      "signal": 11,
+      "stage": "sections",
+      "status": "VMTK_NATIVE_CRASH",
+      "stderr_file": "logs/sections_attempt_1.stderr.txt",
+      "stdout_file": "logs/sections_attempt_1.stdout.txt"
+    },
+    {
+      "attempt": 2,
+      "elapsed_seconds": 3.61771,
+      "return_code": 0,
+      "side": "right",
+      "signal": null,
+      "stage": "centerline",
+      "status": "PASS",
+      "stderr_file": "logs/centerline_attempt_2.stderr.txt",
+      "stdout_file": "logs/centerline_attempt_2.stdout.txt"
+    },
+    {
+      "attempt": 2,
+      "elapsed_seconds": 17.437051,
+      "return_code": -11,
+      "side": "right",
+      "signal": 11,
+      "stage": "sections",
+      "status": "VMTK_NATIVE_CRASH",
+      "stderr_file": "logs/sections_attempt_2.stderr.txt",
+      "stdout_file": "logs/sections_attempt_2.stdout.txt"
+    },
+    {
+      "attempt": 3,
+      "elapsed_seconds": 3.69685,
+      "return_code": 0,
+      "side": "right",
+      "signal": null,
+      "stage": "centerline",
+      "status": "PASS",
+      "stderr_file": "logs/centerline_attempt_3.stderr.txt",
+      "stdout_file": "logs/centerline_attempt_3.stdout.txt"
+    },
+    {
+      "attempt": 3,
+      "elapsed_seconds": 17.374013,
+      "return_code": -11,
+      "side": "right",
+      "signal": 11,
+      "stage": "sections",
+      "status": "VMTK_NATIVE_CRASH",
+      "stderr_file": "logs/sections_attempt_3.stderr.txt",
+      "stdout_file": "logs/sections_attempt_3.stdout.txt"
+    }
+  ],
+  "surface_status": "PASS",
+  "warning_classification": {
+    "lumen_fragmented_outside_connecting_component": "REQUIRES_GEOMETRY_CAUTION"
+  }
+}

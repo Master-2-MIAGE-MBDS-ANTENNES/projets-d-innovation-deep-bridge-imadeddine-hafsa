@@ -1,0 +1,3 @@
+SENSITIVE_DERIVED_MEDICAL_DATA — DO_NOT_SHARE
+
+Contains derived medical masks and optional QC overlays. Keep private. Never send this bundle for external review.

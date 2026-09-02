@@ -1,0 +1,7 @@
+artifacts_private/** -text -diff -merge
+deepbridge_cuda_private_artifacts_*/** -text -diff -merge
+reports/*.json -text -diff -merge
+*.nii filter=lfs diff=lfs merge=lfs -text
+*.nii.gz filter=lfs diff=lfs merge=lfs -text
+*.vtp filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text

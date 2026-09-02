@@ -1,0 +1,126 @@
+{
+  "case_uid": "case_735e256d06a70877e9a3",
+  "classification": "SENSITIVE_DERIVED_MEDICAL_DATA — DO_NOT_SHARE",
+  "expected_structures": [
+    "common_carotid_artery_left",
+    "common_carotid_artery_right",
+    "internal_carotid_artery_left",
+    "internal_carotid_artery_right"
+  ],
+  "missing_structures": [],
+  "present_structures": [
+    "common_carotid_artery_left",
+    "common_carotid_artery_right",
+    "internal_carotid_artery_left",
+    "internal_carotid_artery_right"
+  ],
+  "preview_status_does_not_affect_case_verdict": true,
+  "previews": [
+    {
+      "archive_path": "previews/common_carotid_artery_left.png",
+      "sha256": "717e49854bca45f12486a6c715571aa355181914c520d286888596ca69cd704b",
+      "status": "CREATED",
+      "structure": "common_carotid_artery_left"
+    },
+    {
+      "archive_path": "previews/common_carotid_artery_right.png",
+      "sha256": "7b5efbaa1ec8179c594cb9dad8eaf168e316f5382dfcc50e55ee4f00ff49bcff",
+      "status": "CREATED",
+      "structure": "common_carotid_artery_right"
+    },
+    {
+      "archive_path": "previews/internal_carotid_artery_left.png",
+      "sha256": "380cfe4e4e70fa36acc64ee8373e6894104b4e279a52bfb801cb76ddf7f761f7",
+      "status": "CREATED",
+      "structure": "internal_carotid_artery_left"
+    },
+    {
+      "archive_path": "previews/internal_carotid_artery_right.png",
+      "sha256": "af6ffabea1c13dd64cb53e7159a3631ed53602d37cc6efe8cb4cd3bdef63d7bb",
+      "status": "CREATED",
+      "structure": "internal_carotid_artery_right"
+    }
+  ],
+  "previews_requested": true,
+  "schema_version": 1,
+  "source_fingerprint": {
+    "dimensions": [
+      512,
+      512,
+      531
+    ],
+    "sha256": "e0c59559988ea2ff97615ff879bc3bde45ede964abf0d4e3202ed29f307c16bf",
+    "spacing": [
+      0.492188,
+      0.492188,
+      0.625
+    ]
+  },
+  "source_nifti_included": false,
+  "tasks": [
+    {
+      "device": "gpu",
+      "masks": [
+        {
+          "archive_path": "masks/common_carotid_artery_left.nii.gz",
+          "sha256": "1db64a44b89141caf1d7474793a727ab1f7590e417509ca96c678eaf2d7ea8a7",
+          "size_bytes": 619792,
+          "structure": "common_carotid_artery_left"
+        },
+        {
+          "archive_path": "masks/common_carotid_artery_right.nii.gz",
+          "sha256": "fbc7e08b4ab38fcb96c06061dcfea09359e9d2f44894f9ec194287a7a65c99d6",
+          "size_bytes": 617596,
+          "structure": "common_carotid_artery_right"
+        }
+      ],
+      "missing_structures": [],
+      "native_report": {
+        "archive_path": "native_reports/total.totalsegmentator.json",
+        "removed_private_fields": [
+          "input",
+          "output"
+        ],
+        "sha256": "7bbe26fb6f848d7e96d34cf92d30f0aa643107a41c75c1b5f857fccf0fe4b27d",
+        "size_bytes": 652
+      },
+      "provenance_status": "VERIFIED",
+      "resolution_mode": "native",
+      "return_code": 0,
+      "task": "total",
+      "totalsegmentator_version": "2.18.0"
+    },
+    {
+      "device": "gpu",
+      "masks": [
+        {
+          "archive_path": "masks/internal_carotid_artery_left.nii.gz",
+          "sha256": "a57645a9aef65d46d875577c0520e67218177d523b053512b49c1d71455750b7",
+          "size_bytes": 613628,
+          "structure": "internal_carotid_artery_left"
+        },
+        {
+          "archive_path": "masks/internal_carotid_artery_right.nii.gz",
+          "sha256": "e1ffd6c05007965dbc9c5c4c97ef62acb83290f9feed78a798bdd42789519df6",
+          "size_bytes": 612489,
+          "structure": "internal_carotid_artery_right"
+        }
+      ],
+      "missing_structures": [],
+      "native_report": {
+        "archive_path": "native_reports/headneck_bones_vessels.totalsegmentator.json",
+        "removed_private_fields": [
+          "input",
+          "output"
+        ],
+        "sha256": "de6f331d6244f0792b85064018073ccb5c6a146832769c775ffe6eaeb1722dc0",
+        "size_bytes": 1255
+      },
+      "provenance_status": "VERIFIED",
+      "resolution_mode": "native",
+      "return_code": 0,
+      "task": "headneck_bones_vessels",
+      "totalsegmentator_version": "2.18.0"
+    }
+  ]
+}

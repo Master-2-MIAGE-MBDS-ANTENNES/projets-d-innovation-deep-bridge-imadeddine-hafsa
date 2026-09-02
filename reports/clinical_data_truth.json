@@ -1,0 +1,130 @@
+{
+  "real_data_rows": 651,
+  "formatted_empty_rows_excluded": 7,
+  "rows_with_codes": 150,
+  "duration_kop_error_cells": 57,
+  "patch_eversion": {
+    "column": "patch = 1, eversion = 2",
+    "encoding": {
+      "1": "patch",
+      "2": "eversion"
+    },
+    "global": {
+      "eversion_2": 246,
+      "patch_1": 405
+    },
+    "with_codes": {
+      "eversion_2": 34,
+      "patch_1": 116
+    }
+  },
+  "candidate_counts_by_cohort": {
+    "s_plus": {
+      "column": "S+",
+      "global": {
+        "0": 400,
+        "1": 250,
+        "missing": 1
+      },
+      "with_codes": {
+        "0": 63,
+        "1": 87
+      }
+    },
+    "shunt": {
+      "column": "shunt",
+      "global": {
+        "0": 611,
+        "1": 40
+      },
+      "with_codes": {
+        "0": 127,
+        "1": 23
+      }
+    },
+    "arterio": {
+      "column": "Arterio",
+      "global": {
+        "0": 214,
+        "1": 435,
+        "other": 2
+      },
+      "with_codes": {
+        "0": 46,
+        "1": 104
+      }
+    },
+    "anomalie": {
+      "column": "Anomalie",
+      "global": {
+        "0": 632,
+        "1": 18,
+        "other": 1
+      },
+      "with_codes": {
+        "0": 147,
+        "1": 3
+      }
+    },
+    "complication_n": {
+      "column": "cplction N (stroke + periph)",
+      "global": {
+        "0": 617,
+        "1": 33,
+        "other": 1
+      },
+      "with_codes": {
+        "0": 141,
+        "1": 8,
+        "other": 1
+      }
+    },
+    "ait_avc": {
+      "column": "AIT/AVC",
+      "global": {
+        "0": 633,
+        "1": 17,
+        "missing": 1
+      },
+      "with_codes": {
+        "0": 144,
+        "1": 5,
+        "missing": 1
+      }
+    },
+    "complication_j30": {
+      "column": "cplication J30",
+      "global": {
+        "0": 563,
+        "1": 87,
+        "other": 1
+      },
+      "with_codes": {
+        "0": 136,
+        "1": 13,
+        "other": 1
+      }
+    },
+    "hematomas": {
+      "column": "Hématomes",
+      "global": {
+        "0": 544,
+        "1": 20,
+        "missing": 87
+      },
+      "with_codes": {
+        "0": 119,
+        "1": 4,
+        "missing": 27
+      }
+    }
+  },
+  "duplicate_detection": {
+    "clinical_code_duplicate_groups": 0,
+    "clinical_code_extra_rows": 0,
+    "patient_number_candidate_duplicate_groups": 246,
+    "patient_number_candidate_extra_rows": 286,
+    "split_policy": "patient-grouped; never split line by line"
+  },
+  "target_decision": "DEFERRED_MEDICAL_DEFINITION_REQUIRED"
+}

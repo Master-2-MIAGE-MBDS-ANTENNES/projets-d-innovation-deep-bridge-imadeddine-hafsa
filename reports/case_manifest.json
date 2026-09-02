@@ -1,0 +1,80 @@
+[
+  {
+    "case_uid": "case_735e256d06a70877e9a3",
+    "display_alias": "patient_001",
+    "clinical_code": "SF103E8_10.241.3.232_20210127172201109_CT",
+    "StudyInstanceUID": "2.16.840.1.113669.632.21.3146411526.1079754659.18083509031524675",
+    "SeriesInstanceUID": "2.16.840.1.113669.632.21.3146411526.1079754659.17098414842531004",
+    "source_folder": "extracted_sample/SF103E8_10.241.3.232_20210127172201109_CT",
+    "nifti_path": "nifti_sample/patient_001.nii.gz",
+    "nifti_sha256": "e0c59559988ea2ff97615ff879bc3bde45ede964abf0d4e3202ed29f307c16bf",
+    "dimensions": [
+      512,
+      512,
+      531
+    ],
+    "spacing": [
+      0.492188,
+      0.492188,
+      0.625
+    ],
+    "scan_date": "2015-08-10",
+    "intervention_date": "2015-08-21",
+    "delta_days": 11,
+    "mapping_status": "MATCHED_UNIQUE",
+    "qc_status": "PASS",
+    "warnings": []
+  },
+  {
+    "case_uid": "case_d0652b8c451af78a653a",
+    "display_alias": "patient_003",
+    "clinical_code": "sf103e9_10.241.3.233_20210119124708117_CT",
+    "StudyInstanceUID": "2.16.840.1.113669.632.21.1182818562.2954129155.12379255591544585",
+    "SeriesInstanceUID": "2.16.840.1.113669.632.21.1182818562.2954129155.37321714022482161",
+    "source_folder": "extracted_sample/sf103e9_10.241.3.233_20210119124708117_CT",
+    "nifti_path": "nifti_sample/patient_003.nii.gz",
+    "nifti_sha256": "2af6fa023b3f3ea1a486c1b2f92e4419a20b4432cc2a19ffe9c1d44561b13637",
+    "dimensions": [
+      512,
+      512,
+      1232
+    ],
+    "spacing": [
+      0.501953,
+      0.501953,
+      0.3
+    ],
+    "scan_date": "2015-04-23",
+    "intervention_date": "2015-11-30",
+    "delta_days": 221,
+    "mapping_status": "MATCHED_UNIQUE",
+    "qc_status": "PASS",
+    "warnings": []
+  },
+  {
+    "case_uid": "case_e40e0ecbdec882695089",
+    "display_alias": "patient_002",
+    "clinical_code": "SF103E8_10.241.3.232_20210127172347611_CT",
+    "StudyInstanceUID": "2.16.840.1.113669.632.21.1401383941.1617248115.23114052391725254",
+    "SeriesInstanceUID": "2.16.840.1.113669.632.21.1401383941.1617248115.31229713932488731",
+    "source_folder": "extracted_sample/SF103E8_10.241.3.232_20210127172347611_CT",
+    "nifti_path": "nifti_sample/patient_002.nii.gz",
+    "nifti_sha256": "fd2aa72c237d57d9002fff31eb84bbe386380950d7997e54a94d3ea16bfd1d72",
+    "dimensions": [
+      512,
+      512,
+      1151
+    ],
+    "spacing": [
+      0.488281,
+      0.488281,
+      0.3
+    ],
+    "scan_date": "2014-03-31",
+    "intervention_date": "2014-04-04",
+    "delta_days": 4,
+    "mapping_status": "MATCHED_UNIQUE",
+    "qc_status": "PASS",
+    "warnings": []
+  }
+]

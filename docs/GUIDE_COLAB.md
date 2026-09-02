@@ -54,7 +54,7 @@ python -m deepbridge.geometry_bundle
 python -m pytest -q tests/test_batch.py tests/test_cuda_benchmark.py tests/test_second_model_bundle.py tests/test_geometry_bundle.py
 ```
 
-Les ZIP runners ne doivent contenir que du code, la configuration, la documentation et des notebooks non exécutés. Vérifier leur date et conserver leur SHA-256 avant l’upload.
+Les trois ZIP runners sont fournis à la racine du dépôt et récupérés par `git lfs pull`. Ils contiennent uniquement du code, la configuration, la documentation et des notebooks non exécutés. Leur configuration est un gabarit : pour un nouveau lot, renseigner son manifeste et régénérer les ZIP avec les commandes ci-dessus. Leur présence ne nécessite pas de relancer les cas dont les résultats sont déjà importés.
 
 ## 3. Étape A — TotalSegmentator
 
@@ -107,6 +107,6 @@ L’import vérifie les identités, SHA-256, versions, manifestes et artefacts p
 - télécharger tous les ZIP expurgés et privés avant de fermer le runtime ;
 - ne pas monter Google Drive depuis les notebooks officiels ;
 - ne partager que les ZIP explicitement expurgés ;
-- stocker les ZIP privés dans un emplacement local chiffré et ignoré par Git ;
+- conserver les ZIP originaux inchangés ; les résultats existants sont inclus dans le dépôt privé, les nouvelles sorties restent ignorées par défaut ;
 - ne jamais réutiliser les résultats d’un `case_uid` pour un autre ;
 - conserver les sorties partielles et leurs logs : un échec honnête est une preuve utile.

@@ -1,0 +1,5 @@
+NonManifold check.
+Cleaning surface.
+Triangulating surface.
+Computing centerlines.
+Computing centerlines...

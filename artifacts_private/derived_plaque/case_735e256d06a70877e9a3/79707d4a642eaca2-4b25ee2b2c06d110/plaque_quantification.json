@@ -1,0 +1,70 @@
+{
+  "algorithm_version": "discrete-plaque-volume-centerline-relation-v1",
+  "case_uid": "case_735e256d06a70877e9a3",
+  "classification": "SENSITIVE_DERIVED_MEDICAL_DATA_DO_NOT_SHARE",
+  "evidence_version": "79707d4a642eaca2-4b25ee2b2c06d110",
+  "model_inference_run": false,
+  "original_geometry_immutable": true,
+  "schema_version": 1,
+  "sides": {
+    "left": {
+      "attenuation_characterization_status": "NOT_ASSESSED_NO_VALIDATED_CTA_ATTENUATION_PROTOCOL",
+      "centerline_branches_in_relation": [
+        "BIFURCATION",
+        "ICA"
+      ],
+      "composition_claimed": false,
+      "input_mask_sha256": "10b070b5a9225c4ef8b2eac7022501a76946b87eae6d0be8ce51754c9f733ac4",
+      "input_sections_sha256": "135ba9c92bd3aedd46eabb1a4c5295b3e30cb8c91ae05b1a33e65ba56ca2766c",
+      "limitations": [
+        "RESEARCH_ONLY_NOT_CLINICALLY_VALIDATED",
+        "Volume inherits CarotidAnalyzer plaque-mask segmentation uncertainty.",
+        "Longitudinal extent is section-sampled and is not a sub-voxel boundary estimate.",
+        "No plaque composition or vulnerability category is inferred from HU thresholds."
+      ],
+      "longitudinal_extent_mm": 7.843643,
+      "method": "Discrete non-zero plaque-mask voxels multiplied by the affine-derived voxel volume; longitudinal relation uses plaque-adjacent validated physical centerline sections.",
+      "plaque_adjacent_section_count": 21,
+      "qc": [
+        "finite_positive_affine_voxel_volume",
+        "case_specific_plaque_mask",
+        "physical_centerline_arclength_when_available"
+      ],
+      "relation_to_bifurcation": "ADJACENT_TO_BIFURCATION_SECTIONS",
+      "status": "DERIVED_MASK_QUANTIFIED",
+      "volume_mm3": 1195.650388,
+      "voxel_count": 7897,
+      "voxel_volume_mm3": 0.151405646
+    },
+    "right": {
+      "attenuation_characterization_status": "NOT_ASSESSED_NO_VALIDATED_CTA_ATTENUATION_PROTOCOL",
+      "centerline_branches_in_relation": [
+        "BIFURCATION",
+        "ICA"
+      ],
+      "composition_claimed": false,
+      "input_mask_sha256": "2236cd95f024e8ff5c5bbb11906193cf3504f1cc830a1bd00fb5233ce73fe2ea",
+      "input_sections_sha256": "4e048cceac198ddaa716387a3c43e27ddcbfc7ba5227b355c0c06349938a14b8",
+      "limitations": [
+        "RESEARCH_ONLY_NOT_CLINICALLY_VALIDATED",
+        "Volume inherits CarotidAnalyzer plaque-mask segmentation uncertainty.",
+        "Longitudinal extent is section-sampled and is not a sub-voxel boundary estimate.",
+        "No plaque composition or vulnerability category is inferred from HU thresholds."
+      ],
+      "longitudinal_extent_mm": 4.949573,
+      "method": "Discrete non-zero plaque-mask voxels multiplied by the affine-derived voxel volume; longitudinal relation uses plaque-adjacent validated physical centerline sections.",
+      "plaque_adjacent_section_count": 15,
+      "qc": [
+        "finite_positive_affine_voxel_volume",
+        "case_specific_plaque_mask",
+        "physical_centerline_arclength_when_available"
+      ],
+      "relation_to_bifurcation": "ADJACENT_TO_BIFURCATION_SECTIONS",
+      "status": "DERIVED_MASK_QUANTIFIED",
+      "volume_mm3": 44.664666,
+      "voxel_count": 295,
+      "voxel_volume_mm3": 0.151405646
+    }
+  },
+  "source_sha256": "e0c59559988ea2ff97615ff879bc3bde45ede964abf0d4e3202ed29f307c16bf"
+}

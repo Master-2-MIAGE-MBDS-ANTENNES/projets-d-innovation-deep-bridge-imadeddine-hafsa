@@ -1,0 +1,10 @@
+{
+  "case_uid": "case_735e256d06a70877e9a3",
+  "import_contract": "VERIFIED_NO_OVERWRITE",
+  "model_commit": "4f7c7111c1f696bd257035a882badb90d0bb96ca",
+  "model_weight_sha256": "d24a8526a05065b92ddabae5dfdc3507b927f0a296ed4323f7ec771829583285",
+  "private_bundle_sha256": "ccfe63763882a0fc3bafdfbee33fbe96db9a06206633dfa0f164907f8e2e1918",
+  "sanitized_bundle_sha256": "870172691d5e7afdac0d08ac1a0e8c08f4fb5ac29a4d557d693079e99515a8be",
+  "schema_version": 1,
+  "source_sha256": "e0c59559988ea2ff97615ff879bc3bde45ede964abf0d4e3202ed29f307c16bf"
+}

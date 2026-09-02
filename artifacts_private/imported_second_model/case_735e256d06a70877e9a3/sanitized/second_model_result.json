@@ -1,0 +1,135 @@
+{
+  "case_uid": "case_735e256d06a70877e9a3",
+  "classification": "EXTERNAL_SANITIZED_REVIEW_ONLY",
+  "contains_masks": false,
+  "contains_source": false,
+  "limitations": [
+    "research_only_not_clinically_validated",
+    "model_output_requires_qc_and_expert_review",
+    "no_stenosis_value_is_computed_by_this_runner"
+  ],
+  "model": {
+    "labels": {
+      "0": "background",
+      "1": "plaque",
+      "2": "lumen"
+    },
+    "name": "CarotidAnalyzer",
+    "upstream_commit": "4f7c7111c1f696bd257035a882badb90d0bb96ca",
+    "weight_sha256": "d24a8526a05065b92ddabae5dfdc3507b927f0a296ed4323f7ec771829583285"
+  },
+  "schema_version": 1,
+  "sides": {
+    "left": {
+      "ecst": "NOT_COMPUTABLE",
+      "geometry_execution": "NOT_EXECUTED_IN_SECOND_MODEL_RUNNER",
+      "geometry_gate": {
+        "reasons": [
+          "one_native_space_lumen_component_covers_cca_gap_and_ica"
+        ],
+        "side": "left",
+        "status": "GO_VMTK_LEFT"
+      },
+      "nascet": "NOT_COMPUTABLE_UNTIL_VALID_CENTERLINE",
+      "qc": {
+        "cca_prior_coverage": 0.224705,
+        "contralateral_prior_leakage_fraction": 0.0,
+        "critical_failures": [],
+        "distance_to_cca_mm": 0.0,
+        "distance_to_ica_mm": 0.0,
+        "gap_path_coverage": 1.0,
+        "geometry_matches_source": true,
+        "high_density_leakage_fraction": 0.020308,
+        "ica_prior_coverage": 0.62593,
+        "jugular_leakage_status": "NOT_MEASURABLE_NO_JUGULAR_PRIOR",
+        "laterality_coherent": true,
+        "lumen": {
+          "boundary_edge_contact": false,
+          "connected_components": 20,
+          "extent_mm": [
+            32.484,
+            43.313,
+            78.75
+          ],
+          "largest_component_fraction": 0.897758,
+          "physical_volume_mm3": 2579.6494,
+          "voxel_count": 17038
+        },
+        "one_component_connects_cca_to_ica": true,
+        "plaque": {
+          "boundary_edge_contact": false,
+          "connected_components": 5,
+          "extent_mm": [
+            21.656,
+            29.039,
+            36.25
+          ],
+          "largest_component_fraction": 0.918703,
+          "physical_volume_mm3": 1195.650388,
+          "voxel_count": 7897
+        },
+        "side": "left",
+        "status": "CAROTID_SPECIFIC_WARN",
+        "warnings": [
+          "lumen_fragmented_outside_connecting_component",
+          "lumen_largest_component_fraction_below_0_9"
+        ]
+      }
+    },
+    "right": {
+      "ecst": "NOT_COMPUTABLE",
+      "geometry_execution": "NOT_EXECUTED_IN_SECOND_MODEL_RUNNER",
+      "geometry_gate": {
+        "reasons": [
+          "one_native_space_lumen_component_covers_cca_gap_and_ica"
+        ],
+        "side": "right",
+        "status": "GO_VMTK_RIGHT"
+      },
+      "nascet": "NOT_COMPUTABLE_UNTIL_VALID_CENTERLINE",
+      "qc": {
+        "cca_prior_coverage": 0.418378,
+        "contralateral_prior_leakage_fraction": 0.0,
+        "critical_failures": [],
+        "distance_to_cca_mm": 0.0,
+        "distance_to_ica_mm": 0.0,
+        "gap_path_coverage": 1.0,
+        "geometry_matches_source": true,
+        "high_density_leakage_fraction": 0.0,
+        "ica_prior_coverage": 0.3045,
+        "jugular_leakage_status": "NOT_MEASURABLE_NO_JUGULAR_PRIOR",
+        "laterality_coherent": true,
+        "lumen": {
+          "boundary_edge_contact": false,
+          "connected_components": 10,
+          "extent_mm": [
+            21.164,
+            37.898,
+            79.375
+          ],
+          "largest_component_fraction": 0.978054,
+          "physical_volume_mm3": 3408.141095,
+          "voxel_count": 22510
+        },
+        "one_component_connects_cca_to_ica": true,
+        "plaque": {
+          "boundary_edge_contact": false,
+          "connected_components": 5,
+          "extent_mm": [
+            17.719,
+            17.227,
+            39.375
+          ],
+          "largest_component_fraction": 0.691525,
+          "physical_volume_mm3": 44.664666,
+          "voxel_count": 295
+        },
+        "side": "right",
+        "status": "CAROTID_SPECIFIC_WARN",
+        "warnings": [
+          "lumen_fragmented_outside_connecting_component"
+        ]
+      }
+    }
+  }
+}

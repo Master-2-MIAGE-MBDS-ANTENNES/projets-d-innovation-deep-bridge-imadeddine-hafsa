@@ -1,0 +1,100 @@
+[
+  {
+    "attempt": 0,
+    "detail": "unique_26_connected_component_intersecting_CCA_and_ICA_priors",
+    "elapsed_seconds": 0.0,
+    "return_code": 0,
+    "side": "left",
+    "signal": null,
+    "stage": "extract_component",
+    "status": "PASS"
+  },
+  {
+    "attempt": 1,
+    "elapsed_seconds": 4.275773,
+    "return_code": 0,
+    "side": "left",
+    "signal": null,
+    "stage": "surface",
+    "status": "PASS",
+    "stderr_file": "logs/surface_attempt_1.stderr.txt",
+    "stdout_file": "logs/surface_attempt_1.stdout.txt"
+  },
+  {
+    "attempt": 2,
+    "elapsed_seconds": 2.825219,
+    "return_code": 0,
+    "side": "left",
+    "signal": null,
+    "stage": "clean",
+    "status": "PASS",
+    "stderr_file": "logs/clean_attempt_2.stderr.txt",
+    "stdout_file": "logs/clean_attempt_2.stdout.txt"
+  },
+  {
+    "attempt": 1,
+    "elapsed_seconds": 2.95586,
+    "return_code": 0,
+    "side": "left",
+    "signal": null,
+    "stage": "centerline",
+    "status": "PASS",
+    "stderr_file": "logs/centerline_attempt_1.stderr.txt",
+    "stdout_file": "logs/centerline_attempt_1.stdout.txt"
+  },
+  {
+    "attempt": 1,
+    "elapsed_seconds": 19.315829,
+    "return_code": -11,
+    "side": "left",
+    "signal": 11,
+    "stage": "sections",
+    "status": "VMTK_NATIVE_CRASH",
+    "stderr_file": "logs/sections_attempt_1.stderr.txt",
+    "stdout_file": "logs/sections_attempt_1.stdout.txt"
+  },
+  {
+    "attempt": 2,
+    "elapsed_seconds": 2.974006,
+    "return_code": 0,
+    "side": "left",
+    "signal": null,
+    "stage": "centerline",
+    "status": "PASS",
+    "stderr_file": "logs/centerline_attempt_2.stderr.txt",
+    "stdout_file": "logs/centerline_attempt_2.stdout.txt"
+  },
+  {
+    "attempt": 2,
+    "elapsed_seconds": 18.753463,
+    "return_code": -11,
+    "side": "left",
+    "signal": 11,
+    "stage": "sections",
+    "status": "VMTK_NATIVE_CRASH",
+    "stderr_file": "logs/sections_attempt_2.stderr.txt",
+    "stdout_file": "logs/sections_attempt_2.stdout.txt"
+  },
+  {
+    "attempt": 3,
+    "elapsed_seconds": 2.955464,
+    "return_code": 0,
+    "side": "left",
+    "signal": null,
+    "stage": "centerline",
+    "status": "PASS",
+    "stderr_file": "logs/centerline_attempt_3.stderr.txt",
+    "stdout_file": "logs/centerline_attempt_3.stdout.txt"
+  },
+  {
+    "attempt": 3,
+    "elapsed_seconds": 18.687512,
+    "return_code": -11,
+    "side": "left",
+    "signal": 11,
+    "stage": "sections",
+    "status": "VMTK_NATIVE_CRASH",
+    "stderr_file": "logs/sections_attempt_3.stderr.txt",
+    "stdout_file": "logs/sections_attempt_3.stdout.txt"
+  }
+]

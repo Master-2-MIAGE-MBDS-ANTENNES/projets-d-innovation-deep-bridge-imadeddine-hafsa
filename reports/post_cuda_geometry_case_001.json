@@ -1,0 +1,349 @@
+{
+  "case_result_qc_divergences": [],
+  "case_uid": "case_735e256d06a70877e9a3",
+  "classification": "RESEARCH_ONLY_EXPERIMENTAL_NOT_CLINICALLY_VALIDATED",
+  "cuda_truth_verified": true,
+  "derived_geometry": {
+    "left": {
+      "centerline_metrics": null,
+      "centerline_status": "NOT_COMPUTED_GEOMETRY_GATE_CLOSED",
+      "cross_sections_status": "NOT_COMPUTED_GEOMETRY_GATE_CLOSED",
+      "ecst_status": "NOT_COMPUTABLE_WITH_CURRENT_MASKS",
+      "nascet": {
+        "candidate_pct": null,
+        "classification": "RESEARCH_ONLY_EXPERIMENTAL_NOT_CLINICALLY_VALIDATED",
+        "confidence": "NONE",
+        "d_min_mm": null,
+        "d_reference_distal_ica_mm": null,
+        "reason": "reliable_distal_ica_reference_unavailable",
+        "status": "NOT_COMPUTABLE"
+      }
+    },
+    "right": {
+      "centerline_metrics": null,
+      "centerline_status": "NOT_COMPUTED_GEOMETRY_GATE_CLOSED",
+      "cross_sections_status": "NOT_COMPUTED_GEOMETRY_GATE_CLOSED",
+      "ecst_status": "NOT_COMPUTABLE_WITH_CURRENT_MASKS",
+      "nascet": {
+        "candidate_pct": null,
+        "classification": "RESEARCH_ONLY_EXPERIMENTAL_NOT_CLINICALLY_VALIDATED",
+        "confidence": "NONE",
+        "d_min_mm": null,
+        "d_reference_distal_ica_mm": null,
+        "reason": "reliable_distal_ica_reference_unavailable",
+        "status": "NOT_COMPUTABLE"
+      }
+    }
+  },
+  "geometry_gates": [
+    {
+      "reasons": [
+        "cca_ica_connection_disconnected"
+      ],
+      "side": "left",
+      "status": "NEED_SECOND_MODEL"
+    },
+    {
+      "reasons": [
+        "cca_ica_connection_disconnected"
+      ],
+      "side": "right",
+      "status": "NEED_SECOND_MODEL"
+    }
+  ],
+  "junctions": [
+    {
+      "cca": {
+        "approximate_length_mm": 97.857,
+        "interior_axial_voxels_median": 146.0,
+        "persistent_thin_portion": false,
+        "superior_inferior_extent_mm": 96.25
+      },
+      "cca_contact_voxels": 0,
+      "cca_structure": "common_carotid_artery_left",
+      "common_bbox_extent_mm": [
+        26.578,
+        51.188,
+        171.875
+      ],
+      "common_bbox_voxels": "259:314;219:324;40:316",
+      "connection_status": "DISCONNECTED",
+      "endpoint_distance_mm": 9.745,
+      "ica": {
+        "approximate_length_mm": 72.085,
+        "interior_axial_voxels_median": 54.0,
+        "persistent_thin_portion": false,
+        "superior_inferior_extent_mm": 68.125
+      },
+      "ica_contact_voxels": 0,
+      "ica_structure": "internal_carotid_artery_left",
+      "laterality_coherent": true,
+      "longitudinally_continuous": false,
+      "min_gap_mm": 6.866,
+      "neighboring_contact_voxels": 0,
+      "overlap_mm3": 0.0,
+      "overlap_voxels": 0,
+      "side": "left",
+      "small_gap_review_threshold_mm": 1.871,
+      "union_components": 2,
+      "warnings": []
+    },
+    {
+      "cca": {
+        "approximate_length_mm": 75.854,
+        "interior_axial_voxels_median": 214.5,
+        "persistent_thin_portion": true,
+        "superior_inferior_extent_mm": 73.125
+      },
+      "cca_contact_voxels": 0,
+      "cca_structure": "common_carotid_artery_right",
+      "common_bbox_extent_mm": [
+        19.688,
+        36.914,
+        155.625
+      ],
+      "common_bbox_voxels": "179:220;222:298;73:323",
+      "connection_status": "DISCONNECTED",
+      "endpoint_distance_mm": 11.839,
+      "ica": {
+        "approximate_length_mm": 73.666,
+        "interior_axial_voxels_median": 57.0,
+        "persistent_thin_portion": true,
+        "superior_inferior_extent_mm": 73.125
+      },
+      "ica_contact_voxels": 0,
+      "ica_structure": "internal_carotid_artery_right",
+      "laterality_coherent": true,
+      "longitudinally_continuous": false,
+      "min_gap_mm": 8.867,
+      "neighboring_contact_voxels": 0,
+      "overlap_mm3": 0.0,
+      "overlap_voxels": 0,
+      "side": "right",
+      "small_gap_review_threshold_mm": 1.871,
+      "union_components": 2,
+      "warnings": [
+        "cca_persistent_thin_portion_candidate",
+        "ica_persistent_thin_portion_candidate"
+      ]
+    }
+  ],
+  "limitations": [
+    "CCA and ICA originate from distinct TotalSegmentator tasks.",
+    "The bilateral CCA/ICA unions are disconnected and were not bridged.",
+    "No ECA mask is available, so a complete carotid bifurcation is not represented.",
+    "No surface, centerline, cross-section profile, or stenosis percentage was produced.",
+    "The thin-portion flag is a reproducible axial sampling candidate, not an anatomical diagnosis.",
+    "All outputs are research-only and not clinically validated."
+  ],
+  "next_action": "Evaluate one second segmentation model locally for the four carotid structures, then rerun only this post-CUDA geometry gate without altering the verified CUDA artifacts.",
+  "original_cuda_case_verdict": "GO_GEOMETRY_CASE",
+  "recalculated_qc": [
+    {
+      "affine_matches_source": true,
+      "bbox_edge_touch": false,
+      "bounding_box_voxels": "259:301;267:324;40:195",
+      "case_result_divergences": [],
+      "centroid_world_mm": [
+        -17.157,
+        -26.678,
+        -136.893
+      ],
+      "connected_components": 1,
+      "critical_failures": [],
+      "geometry_eligible": true,
+      "geometry_matches_source": true,
+      "largest_component_fraction": 1.0,
+      "laterality_plausible": true,
+      "mask_exists": true,
+      "non_empty": true,
+      "provenance_status": "VERIFIED",
+      "qform_code": 1,
+      "qform_matches_source": true,
+      "sform_code": 1,
+      "sform_matches_source": true,
+      "shape": [
+        512,
+        512,
+        531
+      ],
+      "spacing_mm": [
+        0.492188,
+        0.492188,
+        0.625
+      ],
+      "structure": "common_carotid_artery_left",
+      "task": "total",
+      "technical_qc": "PASS",
+      "volume_mm3": 3685.668,
+      "voxel_count": 24343,
+      "warnings": []
+    },
+    {
+      "affine_matches_source": true,
+      "bbox_edge_touch": false,
+      "bounding_box_voxels": "179:220;240:298;73:191",
+      "case_result_divergences": [],
+      "centroid_world_mm": [
+        20.258,
+        -19.295,
+        -121.548
+      ],
+      "connected_components": 1,
+      "critical_failures": [],
+      "geometry_eligible": true,
+      "geometry_matches_source": true,
+      "largest_component_fraction": 1.0,
+      "laterality_plausible": true,
+      "mask_exists": true,
+      "non_empty": true,
+      "provenance_status": "VERIFIED",
+      "qform_code": 1,
+      "qform_matches_source": true,
+      "sform_code": 1,
+      "sform_matches_source": true,
+      "shape": [
+        512,
+        512,
+        531
+      ],
+      "spacing_mm": [
+        0.492188,
+        0.492188,
+        0.625
+      ],
+      "structure": "common_carotid_artery_right",
+      "task": "total",
+      "technical_qc": "PASS",
+      "volume_mm3": 3458.559,
+      "voxel_count": 22843,
+      "warnings": []
+    },
+    {
+      "affine_matches_source": true,
+      "bbox_edge_touch": false,
+      "bounding_box_voxels": "291:314;219:277;206:316",
+      "case_result_divergences": [],
+      "centroid_world_mm": [
+        -28.987,
+        -4.074,
+        -48.876
+      ],
+      "connected_components": 1,
+      "critical_failures": [],
+      "geometry_eligible": true,
+      "geometry_matches_source": true,
+      "largest_component_fraction": 1.0,
+      "laterality_plausible": true,
+      "mask_exists": true,
+      "non_empty": true,
+      "provenance_status": "VERIFIED",
+      "qform_code": 1,
+      "qform_matches_source": true,
+      "sform_code": 1,
+      "sform_matches_source": true,
+      "shape": [
+        512,
+        512,
+        531
+      ],
+      "spacing_mm": [
+        0.492188,
+        0.492188,
+        0.625
+      ],
+      "structure": "internal_carotid_artery_left",
+      "task": "headneck_bones_vessels",
+      "technical_qc": "PASS",
+      "volume_mm3": 1098.902,
+      "voxel_count": 7258,
+      "warnings": []
+    },
+    {
+      "affine_matches_source": true,
+      "bbox_edge_touch": false,
+      "bounding_box_voxels": "179:207;222:251;205:323",
+      "case_result_divergences": [],
+      "centroid_world_mm": [
+        24.298,
+        2.071,
+        -45.0
+      ],
+      "connected_components": 1,
+      "critical_failures": [],
+      "geometry_eligible": true,
+      "geometry_matches_source": true,
+      "largest_component_fraction": 1.0,
+      "laterality_plausible": true,
+      "mask_exists": true,
+      "non_empty": true,
+      "provenance_status": "VERIFIED",
+      "qform_code": 1,
+      "qform_matches_source": true,
+      "sform_code": 1,
+      "sform_matches_source": true,
+      "shape": [
+        512,
+        512,
+        531
+      ],
+      "spacing_mm": [
+        0.492188,
+        0.492188,
+        0.625
+      ],
+      "structure": "internal_carotid_artery_right",
+      "task": "headneck_bones_vessels",
+      "technical_qc": "PASS",
+      "volume_mm3": 1036.22,
+      "voxel_count": 6844,
+      "warnings": []
+    }
+  ],
+  "runtime": {
+    "cuda_available": true,
+    "cuda_runtime": "12.8",
+    "gpu_count": 1,
+    "gpu_names": [
+      "Tesla T4"
+    ],
+    "python": "3.12.13",
+    "torch": "2.11.0+cu128",
+    "totalsegmentator": "2.18.0"
+  },
+  "schema_version": 1,
+  "source_fingerprint": {
+    "dimensions": [
+      512,
+      512,
+      531
+    ],
+    "sha256": "e0c59559988ea2ff97615ff879bc3bde45ede964abf0d4e3202ed29f307c16bf",
+    "spacing_mm": [
+      0.492188,
+      0.492188,
+      0.625
+    ]
+  },
+  "tasks": [
+    {
+      "device_used": "gpu",
+      "provenance_status": "VERIFIED",
+      "resolution_mode": "native",
+      "return_code": 0,
+      "task": "total"
+    },
+    {
+      "device_used": "gpu",
+      "provenance_status": "VERIFIED",
+      "resolution_mode": "native",
+      "return_code": 0,
+      "task": "headneck_bones_vessels"
+    }
+  ],
+  "vmtk": {
+    "executed": false,
+    "installed_by_this_lot": false,
+    "status": "NOT_INSTALLED_NOT_REQUIRED_GATE_CLOSED"
+  }
+}

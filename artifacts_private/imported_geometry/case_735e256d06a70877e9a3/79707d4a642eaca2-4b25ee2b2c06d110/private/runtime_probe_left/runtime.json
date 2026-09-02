@@ -1,0 +1,8 @@
+{
+  "numpy": "1.26.4",
+  "platform": "linux",
+  "python": "3.11.8",
+  "runner": "geometry-vmtk-crash-safe-2",
+  "vmtk": "1.5.0",
+  "vtk": "9.2.6"
+}

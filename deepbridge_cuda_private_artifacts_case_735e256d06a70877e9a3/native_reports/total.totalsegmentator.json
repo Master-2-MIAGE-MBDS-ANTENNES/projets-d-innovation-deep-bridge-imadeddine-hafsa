@@ -1,0 +1,28 @@
+{
+  "classes": {
+    "57": "common_carotid_artery_right",
+    "58": "common_carotid_artery_left"
+  },
+  "device": "gpu",
+  "fast": false,
+  "fastest": false,
+  "license_required": false,
+  "modality": "CT",
+  "multilabel": false,
+  "nnunetv2_version": "2.8.1",
+  "num_classes": 2,
+  "output_files": [
+    "common_carotid_artery_left.nii.gz",
+    "common_carotid_artery_right.nii.gz"
+  ],
+  "output_type": "nifti",
+  "roi_subset": [
+    "common_carotid_artery_left",
+    "common_carotid_artery_right"
+  ],
+  "runtime_seconds": 88.34,
+  "save_lowres": false,
+  "task": "total",
+  "torch_version": "2.11.0+cu128",
+  "totalsegmentator_version": "2.18.0"
+}

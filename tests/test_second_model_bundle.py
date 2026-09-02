@@ -79,7 +79,7 @@ def test_medical_extension_is_rejected_before_bundle_creation(tmp_path: Path) ->
         validate_second_model_runner_files(tmp_path, [forbidden])
 
 
-def test_second_model_results_and_runner_are_git_ignored() -> None:
+def test_new_second_model_outputs_remain_ignored_by_default() -> None:
     for relative in (
         "deepbridge_second_model_runner.zip",
         "deepbridge_carotid_result_case_test.zip",
@@ -87,8 +87,19 @@ def test_second_model_results_and_runner_are_git_ignored() -> None:
         "second_model_results/private_case_test/masks/lumen.nii.gz",
     ):
         completed = subprocess.run(
-            ["git", "check-ignore", "-q", relative],
+            ["git", "check-ignore", "--no-index", "-q", relative],
             cwd=ROOT,
             check=False,
         )
         assert completed.returncode == 0, relative
+
+
+def test_distributed_runner_uses_git_lfs() -> None:
+    completed = subprocess.run(
+        ["git", "check-attr", "filter", "--", "deepbridge_second_model_runner.zip"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    assert completed.stdout.strip() == "deepbridge_second_model_runner.zip: filter: lfs"

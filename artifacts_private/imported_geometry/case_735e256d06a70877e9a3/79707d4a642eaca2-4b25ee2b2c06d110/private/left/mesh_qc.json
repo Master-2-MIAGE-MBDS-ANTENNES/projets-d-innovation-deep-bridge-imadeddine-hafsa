@@ -1,0 +1,53 @@
+{
+  "cleaned": {
+    "artificial_bridge_applied": false,
+    "boundary_edges": 0,
+    "bounds_ras_mm": [
+      -35.69313,
+      -16.989985,
+      -22.619675,
+      6.419418,
+      -119.9375,
+      -40.5625
+    ],
+    "connected_regions": 1,
+    "degenerate_cells_present": 0,
+    "degenerate_cells_removed": 0,
+    "maximum_triangle_area_mm2": 0.18672681955,
+    "measurement_surface_smoothed": false,
+    "minimum_triangle_area_mm2": 0.062242095492,
+    "non_manifold_edges": 0,
+    "open_profile_status": "CLOSED_FROM_BINARY_MASK",
+    "pass": true,
+    "points": 10042,
+    "scale_changed": false,
+    "self_intersection_check": "NOT_AVAILABLE_AS_ROBUST_NATIVE_VMTK_1_5_FILTER",
+    "triangles": 20084
+  },
+  "raw": {
+    "artificial_bridge_applied": false,
+    "boundary_edges": 0,
+    "bounds_ras_mm": [
+      -35.69313,
+      -16.989985,
+      -22.619675,
+      6.419418,
+      -119.9375,
+      -40.5625
+    ],
+    "connected_regions": 1,
+    "degenerate_cells_present": 0,
+    "degenerate_cells_removed": 0,
+    "maximum_triangle_area_mm2": 0.18672681955,
+    "measurement_surface_smoothed": false,
+    "minimum_triangle_area_mm2": 0.062242095492,
+    "non_manifold_edges": 0,
+    "open_profile_status": "CLOSED_FROM_BINARY_MASK",
+    "pass": true,
+    "points": 10042,
+    "scale_changed": false,
+    "self_intersection_check": "NOT_AVAILABLE_AS_ROBUST_NATIVE_VMTK_1_5_FILTER",
+    "triangles": 20084
+  },
+  "side": "left"
+}

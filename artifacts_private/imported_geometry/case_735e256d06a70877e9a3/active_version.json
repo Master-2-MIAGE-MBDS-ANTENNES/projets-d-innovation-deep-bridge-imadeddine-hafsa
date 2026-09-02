@@ -1,0 +1,7 @@
+{
+  "activation_policy": "EXPLICIT_LOCAL_IMMUTABLE_RESULT_VERSION",
+  "case_uid": "case_735e256d06a70877e9a3",
+  "private_bundle_sha256": "4b25ee2b2c06d110d760534dcc51a9a55217bc5ba6ddd10fbde43a90429812e8",
+  "sanitized_bundle_sha256": "79707d4a642eaca2d99e57f65fef499fe1871e7ea6c51323995ffc07e8e4aa16",
+  "version": "79707d4a642eaca2-4b25ee2b2c06d110"
+}

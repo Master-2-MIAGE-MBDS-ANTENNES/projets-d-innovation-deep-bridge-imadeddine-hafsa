@@ -1,0 +1,599 @@
+{
+  "case_uid": "case_735e256d06a70877e9a3",
+  "classification": "SENSITIVE_DERIVED_MEDICAL_DATA — DO_NOT_SHARE",
+  "imported_version": "79707d4a642eaca2-4b25ee2b2c06d110",
+  "model_inference_run": false,
+  "original_geometry_immutable": true,
+  "pipeline_version": "existing-vmtk-evidence-completion-1",
+  "schema_version": 1,
+  "sides": {
+    "left": {
+      "artifact_checksums": {
+        "centerline_validation.json": "cbe3784cc00f5339097653a1b2857548ac6dc99248b267a028711011546b0f47",
+        "diameter_profile_centerline.csv": "e447c90a954c6a563fa50e274eb06fa167184fb34c33dd9280f12b05029a4039",
+        "orthogonal_sections.csv": "135ba9c92bd3aedd46eabb1a4c5295b3e30cb8c91ae05b1a33e65ba56ca2766c",
+        "orthogonal_sections_qc.json": "36b2aacac61f16c76412b832b7c214bcb997681a0c07b3355dec5b4cca1b04a7"
+      },
+      "centerline_attempt_used": 1,
+      "centerline_attempts": [
+        {
+          "abnormal_step_detected": false,
+          "attempt": 1,
+          "branch_transition_distance_mm": 42.343817,
+          "branch_transition_index": 110,
+          "centerline_sha256": "e3d4388da47f9340066b3193c23ce95aefcb0fc23a0596ecd362868cc60ba504",
+          "derived_point_count": 255,
+          "duplicate_points_removed": 1,
+          "edt_agreement": {
+            "correlation": 0.988066,
+            "fraction_within_physical_tolerance": 0.996078,
+            "independent_method": "SCIPY_PHYSICAL_EUCLIDEAN_DISTANCE_TRANSFORM",
+            "maximum_absolute_error_mm": 0.579613,
+            "median_absolute_error_mm": 0.043787,
+            "p95_absolute_error_mm": 0.10556,
+            "tolerance_mm": 0.46774
+          },
+          "endpoint_evidence": {
+            "cca_source_valid": true,
+            "first_to_cca_prior_mm": 0.0,
+            "first_to_ica_prior_mm": 44.42136,
+            "ica_target_valid": true,
+            "last_to_cca_prior_mm": 48.286311,
+            "last_to_ica_prior_mm": 0.0,
+            "tolerance_mm": 0.93548
+          },
+          "ica_to_cca_return_detected": false,
+          "length_mm": 98.378739,
+          "lumen_containment_fraction": 1.0,
+          "maximum_outside_lumen_mm": 0.246094,
+          "maximum_step_mm": 0.500005,
+          "median_step_mm": 0.436821,
+          "native_spacing_mm": [
+            0.492188,
+            0.492188,
+            0.625
+          ],
+          "original_point_count": 256,
+          "physical_tolerance_mm": 0.46774,
+          "reason": null,
+          "self_loop_detected": false,
+          "status": "CENTERLINE_VALIDATED",
+          "validator_version": "physical-centerline-validator-1",
+          "vtk_structure": {
+            "number_of_lines": 1,
+            "number_of_points": 256,
+            "number_of_polys": 0,
+            "point_data_arrays": [
+              "MaximumInscribedSphereRadius"
+            ],
+            "vtk_class": "vtkPolyData"
+          },
+          "warnings": [
+            "VTK_LINEAR_SYSTEM_FACTOR_WARNING",
+            "VTK_DELAUNAY_DEGENERATE_TRIANGLES"
+          ]
+        },
+        {
+          "abnormal_step_detected": false,
+          "attempt": 2,
+          "branch_transition_distance_mm": 42.343817,
+          "branch_transition_index": 110,
+          "centerline_sha256": "e3d4388da47f9340066b3193c23ce95aefcb0fc23a0596ecd362868cc60ba504",
+          "derived_point_count": 255,
+          "duplicate_points_removed": 1,
+          "edt_agreement": {
+            "correlation": 0.988066,
+            "fraction_within_physical_tolerance": 0.996078,
+            "independent_method": "SCIPY_PHYSICAL_EUCLIDEAN_DISTANCE_TRANSFORM",
+            "maximum_absolute_error_mm": 0.579613,
+            "median_absolute_error_mm": 0.043787,
+            "p95_absolute_error_mm": 0.10556,
+            "tolerance_mm": 0.46774
+          },
+          "endpoint_evidence": {
+            "cca_source_valid": true,
+            "first_to_cca_prior_mm": 0.0,
+            "first_to_ica_prior_mm": 44.42136,
+            "ica_target_valid": true,
+            "last_to_cca_prior_mm": 48.286311,
+            "last_to_ica_prior_mm": 0.0,
+            "tolerance_mm": 0.93548
+          },
+          "ica_to_cca_return_detected": false,
+          "length_mm": 98.378739,
+          "lumen_containment_fraction": 1.0,
+          "maximum_outside_lumen_mm": 0.246094,
+          "maximum_step_mm": 0.500005,
+          "median_step_mm": 0.436821,
+          "native_spacing_mm": [
+            0.492188,
+            0.492188,
+            0.625
+          ],
+          "original_point_count": 256,
+          "physical_tolerance_mm": 0.46774,
+          "reason": null,
+          "self_loop_detected": false,
+          "status": "CENTERLINE_VALIDATED",
+          "validator_version": "physical-centerline-validator-1",
+          "vtk_structure": {
+            "number_of_lines": 1,
+            "number_of_points": 256,
+            "number_of_polys": 0,
+            "point_data_arrays": [
+              "MaximumInscribedSphereRadius"
+            ],
+            "vtk_class": "vtkPolyData"
+          },
+          "warnings": [
+            "VTK_LINEAR_SYSTEM_FACTOR_WARNING",
+            "VTK_DELAUNAY_DEGENERATE_TRIANGLES"
+          ]
+        },
+        {
+          "abnormal_step_detected": false,
+          "attempt": 3,
+          "branch_transition_distance_mm": 42.26407,
+          "branch_transition_index": 57,
+          "centerline_sha256": "71b293d2495dacb01ac1f5a70cb6f7e8c7bdaf40cc4f89f781e498c9ffb9c3bd",
+          "derived_point_count": 126,
+          "duplicate_points_removed": 0,
+          "edt_agreement": {
+            "correlation": 0.985805,
+            "fraction_within_physical_tolerance": 0.992063,
+            "independent_method": "SCIPY_PHYSICAL_EUCLIDEAN_DISTANCE_TRANSFORM",
+            "maximum_absolute_error_mm": 0.579613,
+            "median_absolute_error_mm": 0.043766,
+            "p95_absolute_error_mm": 0.104266,
+            "tolerance_mm": 0.46774
+          },
+          "endpoint_evidence": {
+            "cca_source_valid": true,
+            "first_to_cca_prior_mm": 0.0,
+            "first_to_ica_prior_mm": 44.42136,
+            "ica_target_valid": true,
+            "last_to_cca_prior_mm": 48.286311,
+            "last_to_ica_prior_mm": 0.0,
+            "tolerance_mm": 0.93548
+          },
+          "ica_to_cca_return_detected": false,
+          "length_mm": 98.142143,
+          "lumen_containment_fraction": 1.0,
+          "maximum_outside_lumen_mm": 0.246094,
+          "maximum_step_mm": 1.000003,
+          "median_step_mm": 0.836746,
+          "native_spacing_mm": [
+            0.492188,
+            0.492188,
+            0.625
+          ],
+          "original_point_count": 126,
+          "physical_tolerance_mm": 0.46774,
+          "reason": null,
+          "self_loop_detected": false,
+          "status": "CENTERLINE_VALIDATED",
+          "validator_version": "physical-centerline-validator-1",
+          "vtk_structure": {
+            "number_of_lines": 1,
+            "number_of_points": 126,
+            "number_of_polys": 0,
+            "point_data_arrays": [
+              "MaximumInscribedSphereRadius"
+            ],
+            "vtk_class": "vtkPolyData"
+          },
+          "warnings": [
+            "VTK_LINEAR_SYSTEM_FACTOR_WARNING",
+            "VTK_DELAUNAY_DEGENERATE_TRIANGLES"
+          ]
+        }
+      ],
+      "centerline_length_mm": 98.378739,
+      "centerline_produced": true,
+      "centerline_source_relative_path": "artifacts_private/imported_geometry/case_735e256d06a70877e9a3/79707d4a642eaca2-4b25ee2b2c06d110/private/left/centerline_attempt_1.vtp",
+      "centerline_source_sha256": "e3d4388da47f9340066b3193c23ce95aefcb0fc23a0596ecd362868cc60ba504",
+      "centerline_status": "CENTERLINE_VALIDATED",
+      "centerline_validation": {
+        "abnormal_step_detected": false,
+        "branch_transition_distance_mm": 42.343817,
+        "branch_transition_index": 110,
+        "centerline_sha256": "e3d4388da47f9340066b3193c23ce95aefcb0fc23a0596ecd362868cc60ba504",
+        "derived_point_count": 255,
+        "duplicate_points_removed": 1,
+        "edt_agreement": {
+          "correlation": 0.988066,
+          "fraction_within_physical_tolerance": 0.996078,
+          "independent_method": "SCIPY_PHYSICAL_EUCLIDEAN_DISTANCE_TRANSFORM",
+          "maximum_absolute_error_mm": 0.579613,
+          "median_absolute_error_mm": 0.043787,
+          "p95_absolute_error_mm": 0.10556,
+          "tolerance_mm": 0.46774
+        },
+        "endpoint_evidence": {
+          "cca_source_valid": true,
+          "first_to_cca_prior_mm": 0.0,
+          "first_to_ica_prior_mm": 44.42136,
+          "ica_target_valid": true,
+          "last_to_cca_prior_mm": 48.286311,
+          "last_to_ica_prior_mm": 0.0,
+          "tolerance_mm": 0.93548
+        },
+        "ica_to_cca_return_detected": false,
+        "length_mm": 98.378739,
+        "lumen_containment_fraction": 1.0,
+        "maximum_outside_lumen_mm": 0.246094,
+        "maximum_step_mm": 0.500005,
+        "median_step_mm": 0.436821,
+        "native_spacing_mm": [
+          0.492188,
+          0.492188,
+          0.625
+        ],
+        "original_point_count": 256,
+        "physical_tolerance_mm": 0.46774,
+        "reason": null,
+        "self_loop_detected": false,
+        "status": "CENTERLINE_VALIDATED",
+        "validator_version": "physical-centerline-validator-1",
+        "vtk_structure": {
+          "number_of_lines": 1,
+          "number_of_points": 256,
+          "number_of_polys": 0,
+          "point_data_arrays": [
+            "MaximumInscribedSphereRadius"
+          ],
+          "vtk_class": "vtkPolyData"
+        },
+        "warnings": [
+          "VTK_LINEAR_SYSTEM_FACTOR_WARNING",
+          "VTK_DELAUNAY_DEGENERATE_TRIANGLES"
+        ]
+      },
+      "cross_sections_qc": {
+        "acceptance_model": "section must contain the centerline component, remain closed inside the sampling plane, be finite/positive, and agree with MIS minimum caliber within a bound derived from the native voxel diagonal and plane grid",
+        "closed_section_fraction": 0.996078,
+        "engine_version": "native-orthogonal-voxel-sections-1",
+        "measurement_plane": "ORTHOGONAL_TO_PHYSICAL_CENTERLINE",
+        "median_mis_min_caliper_difference_mm": 0.449952,
+        "mis_min_caliper_agreement_fraction_within_resolution_bound": 1.0,
+        "native_spacing_mm": [
+          0.492188,
+          0.492188,
+          0.625
+        ],
+        "physical_voxel_diagonal_mm": 0.93548,
+        "plane_grid_step_mm": 0.246094,
+        "valid_fraction": 0.992157,
+        "vmtk_centerline_sections_used": false
+      },
+      "cross_sections_relative_path": "artifacts_private/derived_geometry/case_735e256d06a70877e9a3/79707d4a642eaca2-4b25ee2b2c06d110/left/orthogonal_sections.csv",
+      "cross_sections_sha256": "135ba9c92bd3aedd46eabb1a4c5295b3e30cb8c91ae05b1a33e65ba56ca2766c",
+      "cross_sections_status": "CROSS_SECTIONS_VALIDATED",
+      "diameter_profile_relative_path": "artifacts_private/derived_geometry/case_735e256d06a70877e9a3/79707d4a642eaca2-4b25ee2b2c06d110/left/diameter_profile_centerline.csv",
+      "diameter_profile_sha256": "e447c90a954c6a563fa50e274eb06fa167184fb34c33dd9280f12b05029a4039",
+      "diameter_profile_status": "REAL_PHYSICAL_PROFILE_AVAILABLE",
+      "ecst": {
+        "conversion_from_nascet_used": false,
+        "method": "NO_NASCET_TO_ECST_CONVERSION",
+        "reason": "current lumen and plaque labels do not establish a validated original outer bulb diameter at the lesion",
+        "status": "NOT_COMPUTABLE_WITH_CURRENT_EVIDENCE",
+        "value_pct": null
+      },
+      "nascet_candidate": {
+        "classification": "RESEARCH_ONLY_NOT_CLINICALLY_VALIDATED",
+        "limitations": [
+          "RESEARCH_ONLY",
+          "NOT_CLINICALLY_VALIDATED"
+        ],
+        "measurements_emitted": false,
+        "method": "NASCET formula using independently validated native orthogonal lumen sections and a stable distal ICA reference",
+        "qc": [
+          "persistent_reduction_candidate_present",
+          "stable_distal_reference_present",
+          "measurement_uncertainty_blocks_nascet"
+        ],
+        "reason": "CANDIDATE_REDUCTION_DOES_NOT_EXCEED_NATIVE_RESOLUTION_UNCERTAINTY",
+        "status": "NOT_COMPUTABLE",
+        "stenosis_detection_status": "UNDETERMINED"
+      },
+      "number_of_valid_sections": 253,
+      "side": "left",
+      "surface_status": "PASS"
+    },
+    "right": {
+      "artifact_checksums": {
+        "centerline_validation.json": "bb273295695c3dd422258d730155cd21fd26d6a34d238644211f8b4ba0ca91fc",
+        "diameter_profile_centerline.csv": "383f7aed0be5fc6aaddbd17cbd41a9bda0939b736037b2429aaf3040c02c87f6",
+        "orthogonal_sections.csv": "4e048cceac198ddaa716387a3c43e27ddcbfc7ba5227b355c0c06349938a14b8",
+        "orthogonal_sections_qc.json": "a3c44b1a2a6913b9b674b6542daefdda4909cac40cb8b6c45243f08f4b2d3f22"
+      },
+      "centerline_attempt_used": 1,
+      "centerline_attempts": [
+        {
+          "abnormal_step_detected": false,
+          "attempt": 1,
+          "branch_transition_distance_mm": 49.453978,
+          "branch_transition_index": 132,
+          "centerline_sha256": "44dfa7060c2d8ae40fe29c28ece8b1bf8c2c560b8ef80df5830a460305843887",
+          "derived_point_count": 258,
+          "duplicate_points_removed": 1,
+          "edt_agreement": {
+            "correlation": 0.994721,
+            "fraction_within_physical_tolerance": 0.992248,
+            "independent_method": "SCIPY_PHYSICAL_EUCLIDEAN_DISTANCE_TRANSFORM",
+            "maximum_absolute_error_mm": 1.141889,
+            "median_absolute_error_mm": 0.044628,
+            "p95_absolute_error_mm": 0.118261,
+            "tolerance_mm": 0.46774
+          },
+          "endpoint_evidence": {
+            "cca_source_valid": true,
+            "first_to_cca_prior_mm": 0.0,
+            "first_to_ica_prior_mm": 51.606204,
+            "ica_target_valid": true,
+            "last_to_cca_prior_mm": 45.293281,
+            "last_to_ica_prior_mm": 0.0,
+            "tolerance_mm": 0.93548
+          },
+          "ica_to_cca_return_detected": false,
+          "length_mm": 95.739451,
+          "lumen_containment_fraction": 1.0,
+          "maximum_outside_lumen_mm": 0.3125,
+          "maximum_step_mm": 0.500005,
+          "median_step_mm": 0.414018,
+          "native_spacing_mm": [
+            0.492188,
+            0.492188,
+            0.625
+          ],
+          "original_point_count": 259,
+          "physical_tolerance_mm": 0.46774,
+          "reason": null,
+          "self_loop_detected": false,
+          "status": "CENTERLINE_VALIDATED",
+          "validator_version": "physical-centerline-validator-1",
+          "vtk_structure": {
+            "number_of_lines": 1,
+            "number_of_points": 259,
+            "number_of_polys": 0,
+            "point_data_arrays": [
+              "MaximumInscribedSphereRadius"
+            ],
+            "vtk_class": "vtkPolyData"
+          },
+          "warnings": [
+            "VTK_LINEAR_SYSTEM_FACTOR_WARNING",
+            "VTK_DELAUNAY_DEGENERATE_TRIANGLES"
+          ]
+        },
+        {
+          "abnormal_step_detected": false,
+          "attempt": 2,
+          "branch_transition_distance_mm": 49.453978,
+          "branch_transition_index": 132,
+          "centerline_sha256": "44dfa7060c2d8ae40fe29c28ece8b1bf8c2c560b8ef80df5830a460305843887",
+          "derived_point_count": 258,
+          "duplicate_points_removed": 1,
+          "edt_agreement": {
+            "correlation": 0.994721,
+            "fraction_within_physical_tolerance": 0.992248,
+            "independent_method": "SCIPY_PHYSICAL_EUCLIDEAN_DISTANCE_TRANSFORM",
+            "maximum_absolute_error_mm": 1.141889,
+            "median_absolute_error_mm": 0.044628,
+            "p95_absolute_error_mm": 0.118261,
+            "tolerance_mm": 0.46774
+          },
+          "endpoint_evidence": {
+            "cca_source_valid": true,
+            "first_to_cca_prior_mm": 0.0,
+            "first_to_ica_prior_mm": 51.606204,
+            "ica_target_valid": true,
+            "last_to_cca_prior_mm": 45.293281,
+            "last_to_ica_prior_mm": 0.0,
+            "tolerance_mm": 0.93548
+          },
+          "ica_to_cca_return_detected": false,
+          "length_mm": 95.739451,
+          "lumen_containment_fraction": 1.0,
+          "maximum_outside_lumen_mm": 0.3125,
+          "maximum_step_mm": 0.500005,
+          "median_step_mm": 0.414018,
+          "native_spacing_mm": [
+            0.492188,
+            0.492188,
+            0.625
+          ],
+          "original_point_count": 259,
+          "physical_tolerance_mm": 0.46774,
+          "reason": null,
+          "self_loop_detected": false,
+          "status": "CENTERLINE_VALIDATED",
+          "validator_version": "physical-centerline-validator-1",
+          "vtk_structure": {
+            "number_of_lines": 1,
+            "number_of_points": 259,
+            "number_of_polys": 0,
+            "point_data_arrays": [
+              "MaximumInscribedSphereRadius"
+            ],
+            "vtk_class": "vtkPolyData"
+          },
+          "warnings": [
+            "VTK_LINEAR_SYSTEM_FACTOR_WARNING",
+            "VTK_DELAUNAY_DEGENERATE_TRIANGLES"
+          ]
+        },
+        {
+          "abnormal_step_detected": false,
+          "attempt": 3,
+          "branch_transition_distance_mm": 49.336973,
+          "branch_transition_index": 65,
+          "centerline_sha256": "b761c63e5af88825c7795a20b4540f98d7ea925a3adf521006e8463f404ea270",
+          "derived_point_count": 126,
+          "duplicate_points_removed": 1,
+          "edt_agreement": {
+            "correlation": 0.992772,
+            "fraction_within_physical_tolerance": 0.992063,
+            "independent_method": "SCIPY_PHYSICAL_EUCLIDEAN_DISTANCE_TRANSFORM",
+            "maximum_absolute_error_mm": 1.141889,
+            "median_absolute_error_mm": 0.044505,
+            "p95_absolute_error_mm": 0.129249,
+            "tolerance_mm": 0.46774
+          },
+          "endpoint_evidence": {
+            "cca_source_valid": true,
+            "first_to_cca_prior_mm": 0.0,
+            "first_to_ica_prior_mm": 51.606204,
+            "ica_target_valid": true,
+            "last_to_cca_prior_mm": 45.293281,
+            "last_to_ica_prior_mm": 0.0,
+            "tolerance_mm": 0.93548
+          },
+          "ica_to_cca_return_detected": false,
+          "length_mm": 95.057602,
+          "lumen_containment_fraction": 1.0,
+          "maximum_outside_lumen_mm": 0.3125,
+          "maximum_step_mm": 1.000003,
+          "median_step_mm": 0.796227,
+          "native_spacing_mm": [
+            0.492188,
+            0.492188,
+            0.625
+          ],
+          "original_point_count": 127,
+          "physical_tolerance_mm": 0.46774,
+          "reason": null,
+          "self_loop_detected": false,
+          "status": "CENTERLINE_VALIDATED",
+          "validator_version": "physical-centerline-validator-1",
+          "vtk_structure": {
+            "number_of_lines": 1,
+            "number_of_points": 127,
+            "number_of_polys": 0,
+            "point_data_arrays": [
+              "MaximumInscribedSphereRadius"
+            ],
+            "vtk_class": "vtkPolyData"
+          },
+          "warnings": [
+            "VTK_LINEAR_SYSTEM_FACTOR_WARNING",
+            "VTK_DELAUNAY_DEGENERATE_TRIANGLES"
+          ]
+        }
+      ],
+      "centerline_length_mm": 95.739451,
+      "centerline_produced": true,
+      "centerline_source_relative_path": "artifacts_private/imported_geometry/case_735e256d06a70877e9a3/79707d4a642eaca2-4b25ee2b2c06d110/private/right/centerline_attempt_1.vtp",
+      "centerline_source_sha256": "44dfa7060c2d8ae40fe29c28ece8b1bf8c2c560b8ef80df5830a460305843887",
+      "centerline_status": "CENTERLINE_VALIDATED",
+      "centerline_validation": {
+        "abnormal_step_detected": false,
+        "branch_transition_distance_mm": 49.453978,
+        "branch_transition_index": 132,
+        "centerline_sha256": "44dfa7060c2d8ae40fe29c28ece8b1bf8c2c560b8ef80df5830a460305843887",
+        "derived_point_count": 258,
+        "duplicate_points_removed": 1,
+        "edt_agreement": {
+          "correlation": 0.994721,
+          "fraction_within_physical_tolerance": 0.992248,
+          "independent_method": "SCIPY_PHYSICAL_EUCLIDEAN_DISTANCE_TRANSFORM",
+          "maximum_absolute_error_mm": 1.141889,
+          "median_absolute_error_mm": 0.044628,
+          "p95_absolute_error_mm": 0.118261,
+          "tolerance_mm": 0.46774
+        },
+        "endpoint_evidence": {
+          "cca_source_valid": true,
+          "first_to_cca_prior_mm": 0.0,
+          "first_to_ica_prior_mm": 51.606204,
+          "ica_target_valid": true,
+          "last_to_cca_prior_mm": 45.293281,
+          "last_to_ica_prior_mm": 0.0,
+          "tolerance_mm": 0.93548
+        },
+        "ica_to_cca_return_detected": false,
+        "length_mm": 95.739451,
+        "lumen_containment_fraction": 1.0,
+        "maximum_outside_lumen_mm": 0.3125,
+        "maximum_step_mm": 0.500005,
+        "median_step_mm": 0.414018,
+        "native_spacing_mm": [
+          0.492188,
+          0.492188,
+          0.625
+        ],
+        "original_point_count": 259,
+        "physical_tolerance_mm": 0.46774,
+        "reason": null,
+        "self_loop_detected": false,
+        "status": "CENTERLINE_VALIDATED",
+        "validator_version": "physical-centerline-validator-1",
+        "vtk_structure": {
+          "number_of_lines": 1,
+          "number_of_points": 259,
+          "number_of_polys": 0,
+          "point_data_arrays": [
+            "MaximumInscribedSphereRadius"
+          ],
+          "vtk_class": "vtkPolyData"
+        },
+        "warnings": [
+          "VTK_LINEAR_SYSTEM_FACTOR_WARNING",
+          "VTK_DELAUNAY_DEGENERATE_TRIANGLES"
+        ]
+      },
+      "cross_sections_qc": {
+        "acceptance_model": "section must contain the centerline component, remain closed inside the sampling plane, be finite/positive, and agree with MIS minimum caliber within a bound derived from the native voxel diagonal and plane grid",
+        "closed_section_fraction": 0.96124,
+        "engine_version": "native-orthogonal-voxel-sections-1",
+        "measurement_plane": "ORTHOGONAL_TO_PHYSICAL_CENTERLINE",
+        "median_mis_min_caliper_difference_mm": 0.56792,
+        "mis_min_caliper_agreement_fraction_within_resolution_bound": 0.946939,
+        "native_spacing_mm": [
+          0.492188,
+          0.492188,
+          0.625
+        ],
+        "physical_voxel_diagonal_mm": 0.93548,
+        "plane_grid_step_mm": 0.246094,
+        "valid_fraction": 0.949612,
+        "vmtk_centerline_sections_used": false
+      },
+      "cross_sections_relative_path": "artifacts_private/derived_geometry/case_735e256d06a70877e9a3/79707d4a642eaca2-4b25ee2b2c06d110/right/orthogonal_sections.csv",
+      "cross_sections_sha256": "4e048cceac198ddaa716387a3c43e27ddcbfc7ba5227b355c0c06349938a14b8",
+      "cross_sections_status": "CROSS_SECTIONS_VALIDATED",
+      "diameter_profile_relative_path": "artifacts_private/derived_geometry/case_735e256d06a70877e9a3/79707d4a642eaca2-4b25ee2b2c06d110/right/diameter_profile_centerline.csv",
+      "diameter_profile_sha256": "383f7aed0be5fc6aaddbd17cbd41a9bda0939b736037b2429aaf3040c02c87f6",
+      "diameter_profile_status": "REAL_PHYSICAL_PROFILE_AVAILABLE",
+      "ecst": {
+        "conversion_from_nascet_used": false,
+        "method": "NO_NASCET_TO_ECST_CONVERSION",
+        "reason": "current lumen and plaque labels do not establish a validated original outer bulb diameter at the lesion",
+        "status": "NOT_COMPUTABLE_WITH_CURRENT_EVIDENCE",
+        "value_pct": null
+      },
+      "nascet_candidate": {
+        "classification": "RESEARCH_ONLY_NOT_CLINICALLY_VALIDATED",
+        "limitations": [
+          "RESEARCH_ONLY",
+          "NOT_CLINICALLY_VALIDATED"
+        ],
+        "measurements_emitted": false,
+        "method": "NASCET formula using independently validated native orthogonal lumen sections and a stable distal ICA reference",
+        "qc": [
+          "persistent_reduction_candidate_present",
+          "stable_distal_reference_present",
+          "measurement_uncertainty_blocks_nascet"
+        ],
+        "reason": "CANDIDATE_REDUCTION_DOES_NOT_EXCEED_NATIVE_RESOLUTION_UNCERTAINTY",
+        "status": "NOT_COMPUTABLE",
+        "stenosis_detection_status": "UNDETERMINED"
+      },
+      "number_of_valid_sections": 245,
+      "side": "right",
+      "surface_status": "PASS"
+    }
+  },
+  "source_sha256": "e0c59559988ea2ff97615ff879bc3bde45ede964abf0d4e3202ed29f307c16bf",
+  "vmtk_rerun": false
+}

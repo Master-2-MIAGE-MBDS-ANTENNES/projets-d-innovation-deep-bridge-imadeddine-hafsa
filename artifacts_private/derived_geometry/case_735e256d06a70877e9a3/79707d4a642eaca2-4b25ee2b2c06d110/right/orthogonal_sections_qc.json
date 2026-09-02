@@ -1,0 +1,22 @@
+{
+  "qc": {
+    "acceptance_model": "section must contain the centerline component, remain closed inside the sampling plane, be finite/positive, and agree with MIS minimum caliber within a bound derived from the native voxel diagonal and plane grid",
+    "closed_section_fraction": 0.96124,
+    "engine_version": "native-orthogonal-voxel-sections-1",
+    "measurement_plane": "ORTHOGONAL_TO_PHYSICAL_CENTERLINE",
+    "median_mis_min_caliper_difference_mm": 0.56792,
+    "mis_min_caliper_agreement_fraction_within_resolution_bound": 0.946939,
+    "native_spacing_mm": [
+      0.492188,
+      0.492188,
+      0.625
+    ],
+    "physical_voxel_diagonal_mm": 0.93548,
+    "plane_grid_step_mm": 0.246094,
+    "valid_fraction": 0.949612,
+    "vmtk_centerline_sections_used": false
+  },
+  "reason": null,
+  "status": "CROSS_SECTIONS_VALIDATED",
+  "valid_count": 245
+}

@@ -13,7 +13,9 @@ Deux usages sont distincts :
 
 Pour une première installation, suivre le [guide Mac / Windows](docs/INSTALLATION.md). Pour une nouvelle analyse, suivre le [guide Colab](docs/GUIDE_COLAB.md).
 
-Prérequis : Python 3.12, Node.js 22.13 ou ultérieur, Git et un navigateur avec WebGL 2. L’affichage local ne nécessite ni carte NVIDIA ni clé de service LLM.
+Prérequis : Python 3.12, Node.js 22.13 ou ultérieur, Git avec Git LFS et un navigateur avec WebGL 2. L’affichage local ne nécessite ni carte NVIDIA ni clé de service LLM.
+
+Le dépôt privé contient les trois scanners locaux et les résultats déjà obtenus. Après le clonage, exécuter `git lfs install --local` puis `git lfs pull` pour récupérer les fichiers d’imagerie et les ZIP. Les cas conservent leur état réel : les résultats complets du premier cas ne sont pas reportés sur les deux autres.
 
 Sur macOS, depuis la racine du projet :
 
@@ -35,9 +37,9 @@ Ouvrir [DeepBridge en local](http://127.0.0.1:5173). Sur une installation déjà
 
 ## Données et utilisation
 
-Le dépôt contient le logiciel, pas les examens médicaux. Les examens et leurs résultats sont installés localement aux emplacements décrits dans le guide d’installation.
+Le dépôt privé réunit le logiciel, les trois scanners et les résultats existants : masques, surfaces, centerlines, profils de diamètre, mesures et manifestes de provenance. Les ZIP originaux de résultats Colab sont conservés à la racine, à côté des trois ZIP runners prêts à télécharger.
 
-Les scanners, masques, résultats des notebooks et manifestes sont conservés hors du suivi Git. Ils constituent les données de travail de l’application.
+Les gros fichiers sont stockés avec Git LFS. Les environnements Python, dépendances Node et caches d’affichage sont reconstruits sur chaque ordinateur ; ils ne sont pas copiés depuis le Mac d’origine.
 
 Sélectionner un examen, parcourir ses coupes, activer les segmentations, examiner les surfaces et les axes vasculaires, puis consulter les mesures gauche/droite et leurs contrôles qualité.
 
@@ -71,7 +73,7 @@ DeepBridge2026/
 
 FastAPI expose les résultats et les événements SSE. React et TanStack Query gèrent l’interface ; Cornerstone3D affiche les coupes et vtk.js les objets 3D. Les mesures viennent de Python, jamais d’un calcul dans le navigateur. Les imports vérifient l’identité du cas et les empreintes des artefacts avant de les enregistrer dans un stockage versionné.
 
-Les dossiers locaux `nifti_sample/`, `artifacts_private/`, `artifacts/`, `reports/`, `excel/`, `raw_cab/` et `extracted_sample/` ne font pas partie du dépôt distribué. Il en va de même pour les ZIP de résultats, les caches et les environnements. Les ZIP runners sont régénérables à partir du code.
+Les scanners de `nifti_sample/`, les imports et résultats dérivés nécessaires dans `artifacts_private/`, les manifestes utiles dans `reports/` et les ZIP disponibles sont inclus dans cette installation. Les nouveaux fichiers générés restent ignorés par défaut pour éviter d’ajouter automatiquement des résultats temporaires. Les sources CAB/DICOM, le classeur Excel, les caches et les environnements ne sont pas nécessaires à la consultation et ne sont pas inclus.
 
 ## Vérifications
 
@@ -96,5 +98,3 @@ Les tests qui exigent des preuves médicales locales sont ignorés si elles sont
 Le projet utilise notamment [TotalSegmentator](https://github.com/wasserth/TotalSegmentator) 2.18.0, [CarotidAnalyzer](https://github.com/PepeEulzer/CarotidAnalyzer), [VMTK](https://github.com/vmtk/vmtk) 1.5.0, [VTK](https://vtk.org/), [vtk.js](https://kitware.github.io/vtk-js/) et [Cornerstone3D](https://www.cornerstonejs.org/).
 
 TotalSegmentator déclare Apache-2.0 dans les métadonnées de la distribution épinglée ; CarotidAnalyzer déclare BSD-3-Clause, au commit `4f7c7111c1f696bd257035a882badb90d0bb96ca` utilisé ici. Les licences des distributions tierces restent la référence, y compris celles de React, FastAPI, NumPy, SciPy, NiBabel, pydicom et MONAI. Aucun de ces composants n’est présenté comme une création de DeepBridge.
-
-Les poids des modèles sont obtenus séparément et ne sont pas inclus. Le dépôt n’accorde aucun droit sur les données médicales ni sur les poids. Les droits de redistribution du code propre au projet doivent être confirmés avec l’auteur et l’établissement. La transmission des examens nécessite une autorisation et un canal adapté, distinct du dépôt de code.
