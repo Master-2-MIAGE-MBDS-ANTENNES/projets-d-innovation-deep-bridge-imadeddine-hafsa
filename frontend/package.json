@@ -1,0 +1,42 @@
+{
+  "name": "deepbridge-workstation",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@cornerstonejs/core": "5.8.2",
+    "@cornerstonejs/metadata": "5.8.2",
+    "@cornerstonejs/nifti-volume-loader": "5.8.2",
+    "@cornerstonejs/tools": "5.8.2",
+    "@kitware/vtk.js": "36.4.1",
+    "@tanstack/react-query": "5.102.8",
+    "events": "3.3.0",
+    "lucide-react": "1.38.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "url": "0.11.4"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "7.0.1",
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.1.1",
+    "jsdom": "28.1.0",
+    "typescript": "7.0.2",
+    "vite": "8.2.2",
+    "vitest": "4.1.11"
+  },
+  "overrides": {
+    "adm-zip": "0.6.0"
+  }
+}

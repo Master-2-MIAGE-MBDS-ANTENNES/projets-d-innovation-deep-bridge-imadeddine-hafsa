@@ -1,0 +1,38 @@
+[paths]
+excel_dir = "excel"
+dicom_dir = "extracted_sample"
+nifti_dir = "nifti_sample"
+conversion_report = "reports/nifti_conversion_sample.csv"
+manifest_json = "reports/case_manifest.json"
+manifest_csv = "reports/case_manifest.csv"
+clinical_json = "reports/clinical_data_truth.json"
+clinical_md = "reports/clinical_data_truth.md"
+artifacts_dir = "artifacts/segmentations"
+benchmark_csv = "reports/segmentation_benchmark.csv"
+benchmark_md = "reports/segmentation_benchmark.md"
+verdict_json = "reports/segmentation_verdict.json"
+previews_dir = "reports/segmentation_previews"
+totalseg_home = ".cache/totalsegmentator"
+runtime_fingerprint_json = "reports/runtime_fingerprint.json"
+sanitized_review_json = "reports/deepbridge_review_sanitized.json"
+runtime_retry_status_json = "CURRENT_RUNTIME_AND_RETRY_STATUS.json"
+runtime_retry_status_md = "CURRENT_RUNTIME_AND_RETRY_STATUS.md"
+
+[segmentation]
+cca_task = "total"
+cca_classes = ["common_carotid_artery_left", "common_carotid_artery_right"]
+ica_task = "headneck_bones_vessels"
+ica_classes = ["internal_carotid_artery_left", "internal_carotid_artery_right"]
+device = "auto"
+resolution_mode = "native"
+resampling_order = 1
+higher_order_resampling = true
+robust_crop = true
+force_split = false
+min_start_free_gb = 8.00
+min_runtime_free_gb = 4.00
+min_memory_free_percent = 5
+memory_check_interval_seconds = 10
+local_native_min_ram_gb = 16.00
+largest_component_warn_fraction = 0.50
+max_components_warn = 5

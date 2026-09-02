@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "batch_id": "authorized-cases-template-v1",
+  "classification": "PSEUDONYMOUS_LOCAL_BATCH_CONFIGURATION",
+  "documentation": "Synthetic configuration template. Replace locally with values produced by deepbridge prepare; never commit real case identities or source hashes.",
+  "cases": [
+    {
+      "case_uid": "case_00000000000000000000",
+      "display_alias": "authorized_case_example",
+      "source_nifti_filename": "authorized_case_example.nii.gz",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "expected_provenance_identity": {
+        "case_uid": "case_00000000000000000000",
+        "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "totalsegmentator_version": "2.18.0",
+        "resolution_mode": "native"
+      },
+      "status": "PENDING"
+    }
+  ]
+}
