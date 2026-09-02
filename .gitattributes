@@ -1,3 +1,4 @@
+* text=auto eol=lf
 artifacts_private/** -text -diff -merge
 deepbridge_cuda_private_artifacts_*/** -text -diff -merge
 reports/*.json -text -diff -merge
